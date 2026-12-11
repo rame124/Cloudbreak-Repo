@@ -1,0 +1,100 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8761306683890883062
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 402236375956584354}
+  - component: {fileID: 1886236176211768980}
+  - component: {fileID: 5805585406838858876}
+  - component: {fileID: 9187756077425364299}
+  m_Layer: 0
+  m_Name: DragonManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &402236375956584354
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8761306683890883062}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1538.6293, y: 100.17723, z: -994.9593}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1886236176211768980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8761306683890883062}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 105d6c7e78d4a3b4da166bb6178f2682, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DragonManager
+  dragonAnimator: {fileID: 0}
+  dragon: {fileID: 0}
+  player: {fileID: 0}
+  camera: {fileID: 0}
+  sharedCooldown: 30
+  summonUnavailable: 0
+  fireSupportUnavailable: 0
+  wingSupportUnavailable: 0
+  necessaryStaminaReserve: 0
+  wingbeatStaminaCost: 0
+  firebreathStaminaCost: 0
+  offscreenDistance: 45
+  flightHeight: 15
+  flightSpeed: 22
+  turnSpeed: 6
+  departureDelay: 3
+--- !u!114 &5805585406838858876
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8761306683890883062}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3288a151f24d9da41bec0486afbb63a7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DragonMountManager
+  player: {fileID: 0}
+  playerCamera: {fileID: 0}
+  dragonManager: {fileID: 1886236176211768980}
+  dragonCamera: {fileID: 0}
+  summonDistance: 8
+  groundLayers:
+    serializedVersion: 2
+    m_Bits: 8
+  mountDistance: 8
+--- !u!114 &9187756077425364299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8761306683890883062}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f03d499cd8858dd4c8c5d6e6bbb28dab, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CombatStaminaManager
+  dragonCombat: {fileID: 0}
+  currentStamina: 0
+  staminaRecoveryDelay: 3

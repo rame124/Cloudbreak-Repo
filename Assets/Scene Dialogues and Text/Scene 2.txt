@@ -1,0 +1,20 @@
+<Vaya> Charyx, we need to land and help.
+<Charyx> Yes, but it looks like there are still enemies below. Be prepared for combat.
+
+<Vaya> Is anyone here? Does anyone need help?
+<Villager> Vaya? You're back? Thank goodness! I think most of us are fine, a few guards died in the initial attack though.
+<Vaya> Who would attack the village? What did they want?
+<Villager> It was Auphkei and some brigands. They went into the Elder's house and dragged him away. I don't know where they took him, but I'm sure they haven't gone far.
+<Vaya> Auphkei? Who is that?
+<Villager> He was born and raised here, but left before you were old enough to walk. He was the only one in his group to not have a dragon hatch for him. 
+<Villager> It was a strange year having so many dragons hatch. He must think we're responsible for him not getting a dragon.
+<Vaya> He used to live here? He must have known that we would send our dragon riders to help the western territories and aimed to attack while they were gone!
+<Vaya> If only I hadn't gone to training this morning!
+<Villager> It's not your fault Vaya. Who knows what countermeasures Auphkei might've had to deal with a lone dragon rider. 
+<Villager> No, it is best that he thinks all the dragon riders are gone. This gives you the element of surprise.
+<Villager> I'm sure you'll be able to track him, or even spot his skyship from the skies
+<Vaya> Charyx! Have you seen any other brigands around the island? Someone named Auphkei kidnapped the elder.
+<Charyx> It looks like the ancient turrets in the valley are being activated, with several men at each one, and I think I also spotted some movement at the sky temple.
+<Vaya> It sounds like we have a heading then.
+
+

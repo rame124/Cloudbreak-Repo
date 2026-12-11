@@ -1,0 +1,447 @@
+fileFormatVersion: 2
+guid: 6be35b4fcb88d8540bb0651ec9677616
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: Scene
+      takeName: Scene
+      internalID: -623603649343465320
+      firstFrame: 0
+      lastFrame: 36
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000u
+      curves: []
+      events: []
+      transformMask:
+      - path: 
+        weight: 1
+      - path: hips
+        weight: 1
+      - path: hips/LegConnector.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/FootUpperMiddle.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/FootUpperMiddle.L/FootLowerMiddle.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/FootUpperMiddle.L/FootLowerMiddle.L/FootLowerMiddle.L_end
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/FootUpperPinky.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/FootUpperPinky.L/FootLowerPinky.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/FootUpperPinky.L/FootLowerPinky.L/FootLowerPinky.L_end
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/FootUpperPointer.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/FootUpperPointer.L/FootLowerPointer.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/FootUpperPointer.L/FootLowerPointer.L/FootLowerPointer.L_end
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/ThumbConnector.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/ThumbConnector.L/FootUpperThumb.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/ThumbConnector.L/FootUpperThumb.L/FootLowerThumb.L
+        weight: 1
+      - path: hips/LegConnector.L/Thigh.L/Calf.L/LowerCalf.L/UpperFoot.L/FootPalm.L/ThumbConnector.L/FootUpperThumb.L/FootLowerThumb.L/FootLowerThumb.L_end
+        weight: 1
+      - path: hips/LegConnector.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/FootUpperMiddle.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/FootUpperMiddle.R/FootLowerMiddle.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/FootUpperMiddle.R/FootLowerMiddle.R/FootLowerMiddle.R_end
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/FootUpperPinky.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/FootUpperPinky.R/FootLowerPinky.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/FootUpperPinky.R/FootLowerPinky.R/FootLowerPinky.R_end
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/FootUpperPointer.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/FootUpperPointer.R/FootLowerPointer.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/FootUpperPointer.R/FootLowerPointer.R/FootLowerPointer.R_end
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/ThumbConnector.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/ThumbConnector.R/FootUpperThumb.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/ThumbConnector.R/FootUpperThumb.R/FootLowerThumb.R
+        weight: 1
+      - path: hips/LegConnector.R/Thigh.R/Calf.R/LowerCalf.R/UpperFoot.R/FootPalm.R/ThumbConnector.R/FootUpperThumb.R/FootLowerThumb.R/FootLowerThumb.R_end
+        weight: 1
+      - path: hips/Spine
+        weight: 1
+      - path: hips/Spine/Ribs
+        weight: 1
+      - path: hips/Spine/Ribs/NeckStart
+        weight: 1
+      - path: hips/Spine/Ribs/NeckStart/Bone.004
+        weight: 1
+      - path: hips/Spine/Ribs/NeckStart/Bone.004/Bone.005
+        weight: 1
+      - path: hips/Spine/Ribs/NeckStart/Bone.004/Bone.005/Bone.006
+        weight: 1
+      - path: hips/Spine/Ribs/NeckStart/Bone.004/Bone.005/Bone.006/Bone.007
+        weight: 1
+      - path: hips/Spine/Ribs/NeckStart/Bone.004/Bone.005/Bone.006/Bone.007/Bone.007_end
+        weight: 1
+      - path: hips/Spine/Ribs/NeckStart/Bone.004/Bone.005/Bone.006/Bone.008
+        weight: 1
+      - path: hips/Spine/Ribs/NeckStart/Bone.004/Bone.005/Bone.006/Bone.008/Bone.009
+        weight: 1
+      - path: hips/Spine/Ribs/NeckStart/Bone.004/Bone.005/Bone.006/Bone.008/Bone.009/Bone.009_end
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/ThumbConnector.L.001
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/ThumbConnector.L.001/UpperThumb.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/ThumbConnector.L.001/UpperThumb.L/LowerThumb.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/ThumbConnector.L.001/UpperThumb.L/LowerThumb.L/LowerThumb.L_end
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/UpperMiddle.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/UpperMiddle.L/LowerMiddle.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/UpperMiddle.L/LowerMiddle.L/LowerMiddle.L_end
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/UpperPinky.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/UpperPinky.L/LowerPinky.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/UpperPinky.L/LowerPinky.L/LowerPinky.L_end
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/UpperPointer.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/UpperPointer.L/LowerPointer.L
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.L/Arm.L/Forearm.L/Palm.L/UpperPointer.L/LowerPointer.L/LowerPointer.L_end
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/ThumbConnector.R.001
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/ThumbConnector.R.001/UpperThumb.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/ThumbConnector.R.001/UpperThumb.R/LowerThumb.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/ThumbConnector.R.001/UpperThumb.R/LowerThumb.R/LowerThumb.R_end
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/UpperMiddle.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/UpperMiddle.R/LowerMiddle.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/UpperMiddle.R/LowerMiddle.R/LowerMiddle.R_end
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/UpperPinky.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/UpperPinky.R/LowerPinky.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/UpperPinky.R/LowerPinky.R/LowerPinky.R_end
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/UpperPointer.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/UpperPointer.R/LowerPointer.R
+        weight: 1
+      - path: hips/Spine/Ribs/Shoulder.R/Arm.R/Forearm.R/Palm.R/UpperPointer.R/LowerPointer.R/LowerPointer.R_end
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/UpperPhalange4.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/UpperPhalange4.L/MiddlePhalange4.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/UpperPhalange4.L/MiddlePhalange4.L/LowerPhalange4.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/UpperPhalange4.L/MiddlePhalange4.L/LowerPhalange4.L/LowerPhalange4.L_end
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/UpperPhalange3.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/UpperPhalange3.L/MiddlePhalange3.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/UpperPhalange3.L/MiddlePhalange3.L/LowerPhalange3.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/UpperPhalange3.L/MiddlePhalange3.L/LowerPhalange3.L/LowerPhalange3.L_end
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/WingUlna.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/WingUlna.L/UpperPhalange1.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/WingUlna.L/UpperPhalange1.L/MiddlePhalange1.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/WingUlna.L/UpperPhalange1.L/MiddlePhalange1.L/LowerPhalange1.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/WingUlna.L/UpperPhalange1.L/MiddlePhalange1.L/LowerPhalange1.L/LowerPhalange1.L_end
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/WingUlna.L/UpperPhalange2.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/WingUlna.L/UpperPhalange2.L/MiddlePhalange2.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/WingUlna.L/UpperPhalange2.L/MiddlePhalange2.L/LowerPhalange2.L
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.L/WingHumerus.L/WingRadius.L/WingUlna.L/UpperPhalange2.L/MiddlePhalange2.L/LowerPhalange2.L/LowerPhalange2.L_end
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/UpperPhalange4.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/UpperPhalange4.R/MiddlePhalange4.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/UpperPhalange4.R/MiddlePhalange4.R/LowerPhalange4.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/UpperPhalange4.R/MiddlePhalange4.R/LowerPhalange4.R/LowerPhalange4.R_end
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/UpperPhalange3.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/UpperPhalange3.R/MiddlePhalange3.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/UpperPhalange3.R/MiddlePhalange3.R/LowerPhalange3.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/UpperPhalange3.R/MiddlePhalange3.R/LowerPhalange3.R/LowerPhalange3.R_end
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/WingUlna.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/WingUlna.R/UpperPhalange1.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/WingUlna.R/UpperPhalange1.R/MiddlePhalange1.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/WingUlna.R/UpperPhalange1.R/MiddlePhalange1.R/LowerPhalange1.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/WingUlna.R/UpperPhalange1.R/MiddlePhalange1.R/LowerPhalange1.R/LowerPhalange1.R_end
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/WingUlna.R/UpperPhalange2.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/WingUlna.R/UpperPhalange2.R/MiddlePhalange2.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/WingUlna.R/UpperPhalange2.R/MiddlePhalange2.R/LowerPhalange2.R
+        weight: 1
+      - path: hips/Spine/Ribs/WingConnector.R/WingHumerus.R/WingRadius.R/WingUlna.R/UpperPhalange2.R/MiddlePhalange2.R/LowerPhalange2.R/LowerPhalange2.R_end
+        weight: 1
+      - path: IKFoot.L
+        weight: 1
+      - path: IKFoot.L/IKFoot.L_end
+        weight: 1
+      - path: IKFoot.R
+        weight: 1
+      - path: IKFoot.R/IKFoot.R_end
+        weight: 1
+      - path: IKHand.L
+        weight: 1
+      - path: IKHand.L/IKHand.L_end
+        weight: 1
+      - path: IKHand.R
+        weight: 1
+      - path: IKHand.R/IKHand.R_end
+        weight: 1
+      - path: IKTail
+        weight: 1
+      - path: IKTail/IKTail_end
+        weight: 1
+      - path: IKWing.L
+        weight: 1
+      - path: IKWing.L/IKWing.L_end
+        weight: 1
+      - path: IKWing.R
+        weight: 1
+      - path: IKWing.R/IKWing.R_end
+        weight: 1
+      - path: TailStart
+        weight: 1
+      - path: TailStart/Bone.011
+        weight: 1
+      - path: TailStart/Bone.011/Bone.012
+        weight: 1
+      - path: TailStart/Bone.011/Bone.012/Bone.013
+        weight: 1
+      - path: TailStart/Bone.011/Bone.012/Bone.013/Bone.014
+        weight: 1
+      - path: TailStart/Bone.011/Bone.012/Bone.013/Bone.014/Bone.015
+        weight: 1
+      - path: TailStart/Bone.011/Bone.012/Bone.013/Bone.014/Bone.015/Bone.016
+        weight: 1
+      - path: TailStart/Bone.011/Bone.012/Bone.013/Bone.014/Bone.015/Bone.016/Bone.017
+        weight: 1
+      - path: TailStart/Bone.011/Bone.012/Bone.013/Bone.014/Bone.015/Bone.016/Bone.017/Bone.018
+        weight: 1
+      - path: TailStart/Bone.011/Bone.012/Bone.013/Bone.014/Bone.015/Bone.016/Bone.017/Bone.018/Bone.019
+        weight: 1
+      - path: TailStart/Bone.011/Bone.012/Bone.013/Bone.014/Bone.015/Bone.016/Bone.017/Bone.018/Bone.019/Bone.020
+        weight: 1
+      - path: TailStart/Bone.011/Bone.012/Bone.013/Bone.014/Bone.015/Bone.016/Bone.017/Bone.018/Bone.019/Bone.020/Bone.020_end
+        weight: 1
+      maskType: 0
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 0.01
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {fileID: 9000000, guid: 95dcbd17b3b5c3c47b306f692a64ae25, type: 3}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 2
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

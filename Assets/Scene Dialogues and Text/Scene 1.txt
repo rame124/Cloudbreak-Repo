@@ -1,0 +1,10 @@
+<Charyx> You should probably warm up a bit before attempting the course. (Move around, and familiarize yourself with the controls)
+<Charyx> Alright, let's see how that practicing has paid off.
+<Vaya> I'll need to summon a wall to get enough height for this next jump. (Hold down the Abilities button to select wall, then aim at a nearby ground surface)
+<Charyx> Good, now show me how well you've kept up with your combat training.
+<Charyx> That looks good enough to hold your own for a bit. Are you ready for training with me then? Let me know which attack you'd like me to do. (Abilites button)
+<Charyx> Are you ready to fly now?
+<Charyx> Now it's time for me to show off. (Press Jump or Ascend to take off)
+<Charyx> Do you see that group of dummies in the valley? Let's set them ablaze.
+<Charyx> Vaya, something smells wrong. We're downwind of the targets and I still smell burning.
+<Both> The village!
